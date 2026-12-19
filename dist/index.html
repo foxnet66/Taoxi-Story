@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>桃溪物语</title><meta name="theme-color" content="#f6eac9"><meta name="description" content="拖动画面游览桃溪村，和小狐狸一起种菜、钓鱼，在青绿山水间放一盏河灯。"><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=2"></head><body>
+<canvas id="sky" aria-hidden="true"></canvas><canvas id="world" aria-label="桃溪村三维实景"></canvas><div id="mist"></div><canvas id="fx" aria-hidden="true"></canvas><div id="fibre"></div>
+<div id="hud">
+ <header><div class="brand"><h1>桃溪物语</h1><span>山<br>居</span></div>
+ <div id="datebar"><i id="weather"></i><span id="day"></span><b></b><i data-icon="coin"></i><span id="wealth"></span></div>
+ </header>
+ <div id="tools"><button id="audio" title="开启声音" aria-label="开启声音" data-icon="quiet"></button><button id="night" data-icon="moon" aria-label="切换夜景" title="切换夜景"></button><button id="photo" title="隐藏界面 (H)" aria-label="隐藏界面" data-icon="hide"></button><button data-icon="help" id="help" aria-label="玩法说明" title="玩法说明"></button></div>
+ <button id="nextSong" hidden><span id="songTitle"></span><span>换曲</span></button>
+ <button id="quest"><i data-icon="book"></i><strong>今日手记</strong><span id="prog">0/3</span></button>
+ <div id="zoom"><button data-icon="plus" id="plus" aria-label="放大"></button><button data-icon="minus" id="minus" aria-label="缩小"></button></div>
+ <nav id="rail" aria-label="村落游览"><i class="end"></i><section></section><i class="end"></i></nav>
+ <div id="tip"></div><div id="toast" role="status" aria-live="polite"></div>
+ <div id="floaters"></div>
+ <aside id="catch" hidden><div><strong>溪边垂钓</strong><button data-icon="close" aria-label="收起钓竿" id="cancelFish"></button></div><p id="fishText">鱼漂进入绿色区域时，点「收竿」</p><div class="meter"><i></i><b></b></div><button id="pull" class="action">收竿</button></aside>
+</div>
+<button id="restore" hidden data-icon="hide" aria-label="恢复界面"></button>
+<div id="shade" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="headline"><button id="close" data-icon="close" aria-label="关闭"></button><h2 id="headline"></h2><div id="content"></div></section></div>
+<div id="loader"><div>桃溪物语<small>山色渐开</small></div></div>
+<script src="icons.js?v=2"></script><script src="ink.js?v=2"></script><script src="paint.js?v=2"></script><script src="valley.js?v=2"></script><script src="build.js?v=2"></script><script src="life.js?v=2"></script><script src="music.js?v=2"></script><script src="game.js?v=2"></script>
+</body></html>
